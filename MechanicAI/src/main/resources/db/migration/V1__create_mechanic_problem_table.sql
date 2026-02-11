@@ -1,0 +1,4 @@
+CREATE TABLE mechanic_problem (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    defect VARCHAR(100) NOT NULL
+);
